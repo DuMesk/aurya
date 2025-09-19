@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cakes Fest BSB - Confeitaria Artesanal em Ceilândia | Bolos Personalizados</title>
+    <meta name="description" content="Confeitaria artesanal em Ceilândia especializada em bolos personalizados, bombons, trufas e doces especiais. Aurya Monteiro - qualidade e sabor únicos.">
+    <meta name="keywords" content="confeitaria Ceilândia, bolos personalizados, bombons artesanais, trufas, doces especiais, aurya monteiro">
+    <meta name="author" content="Cakes Fest BSB">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Cakes Fest BSB - Confeitaria Artesanal">
+    <meta property="og:description" content="Bolos personalizados e doces artesanais em Ceilândia">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://cakesfestbsb.com">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    
+    <!-- PWA Meta Tags -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#F8BBD9">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Cakes Fest BSB">
+    <link rel="apple-touch-icon" href="assets/icon-192x192.png">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600;700&family=Open+Sans:wght@300;400;600&display=swap" as="style">
+    <link rel="preload" href="styles.css" as="style">
+    <link rel="preload" href="script.js" as="script">
+    <link rel="preload" href="assets/bolo_futebol.jpeg" as="image">
+    
+    <!-- DNS prefetch for external domains -->
+    <link rel="dns-prefetch" href="//fonts.googleapis.com">
+    <link rel="dns-prefetch" href="//fonts.gstatic.com">
+    <link rel="dns-prefetch" href="//cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="//wa.me">
+    
+    <!-- Preconnect to external domains -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Bakery",
+        "name": "Cakes Fest BSB",
+        "description": "Confeitaria artesanal especializada em bolos personalizados",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Ceilândia",
+            "addressRegion": "DF",
+            "addressCountry": "BR"
+        },
+        "telephone": "+55-61-99455-2429",
+        "openingHours": "Mo-Sa 10:00-18:00",
+        "priceRange": "$$",
+        "servesCuisine": "Confeitaria",
+        "founder": {
+            "@type": "Person",
+            "name": "Aurya Monteiro"
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <i class="fas fa-birthday-cake"></i>
+                <span>Cakes Fest BSB</span>
+            </div>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active-link">Início</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">Sobre</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#products" class="nav__link">Produtos</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#gallery" class="nav__link">Galeria</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contato</a>
+                    </li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+            
+            <div class="nav__actions">
+                <a href="https://wa.me/5561994552429" class="btn btn--primary" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    Fazer Pedido
+                </a>
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main -->
+    <main class="main">
+        <!-- Home -->
+        <section class="home section" id="home">
+            <div class="home__container container grid">
+                <div class="home__data">
+                    <h1 class="home__title">
+                        Confeitaria <span class="text-gradient">Artesanal</span>
+                        <br>em Ceilândia
+                    </h1>
+                    <p class="home__description">
+                        Criamos bolos personalizados, bombons e doces especiais com amor e dedicação. 
+                        Cada criação é única e feita especialmente para você.
+                    </p>
+                    <div class="home__buttons">
+                        <a href="https://wa.me/5561994552429" class="btn btn--primary" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            Fazer Pedido
+                        </a>
+                        <a href="#gallery" class="btn btn--secondary">
+                            <i class="fas fa-images"></i>
+                            Ver Trabalhos
+                        </a>
+                    </div>
+                    <div class="home__info">
+                        <div class="home__info-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Seg-Sáb: 10h às 18h</span>
+                        </div>
+                        <div class="home__info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Ceilândia, DF</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="home__img">
+                    <div class="home__img-bg"></div>
+                    <img src="/img/bolofutebol.png" alt="Bolo personalizado Cakes Fest BSB" class="home__img-main">
+                    <div class="home__decorations">
+                        <div class="decoration decoration--1">🎂</div>
+                        <div class="decoration decoration--2">🍰</div>
+                        <div class="decoration decoration--3">🧁</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Sobre a Cakes Fest BSB</h2>
+                    <p class="section__subtitle">Conheça nossa história e paixão pela confeitaria</p>
+                </div>
+                
+                <div class="about__container grid">
+                    <div class="about__data">
+                        <h3 class="about__title">Aurya Monteiro</h3>
+                        <p class="about__description">
+                            Com anos de experiência em confeitaria artesanal, Aurya Monteiro criou a Cakes Fest BSB 
+                            para levar doçura e alegria para as famílias de Ceilândia. Cada produto é feito com 
+                            ingredientes selecionados e muito carinho.
+                        </p>
+                        
+                        <div class="about__features">
+                            <div class="feature">
+                                <i class="fas fa-heart"></i>
+                                <div>
+                                    <h4>Feito com Amor</h4>
+                                    <p>Cada doce é preparado com dedicação e carinho especial</p>
+                                </div>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-leaf"></i>
+                                <div>
+                                    <h4>Ingredientes Selecionados</h4>
+                                    <p>Utilizamos apenas os melhores ingredientes para nossos produtos</p>
+                                </div>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-palette"></i>
+                                <div>
+                                    <h4>Personalização Total</h4>
+                                    <p>Criamos doces únicos de acordo com seu gosto e ocasião</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about__img">
+                        <img src="/img/doces.png" alt="Confeiteira Aurya Monteiro" class="about__img-main">
+                        <div class="about__experience">
+                            <span class="about__experience-number">5+</span>
+                            <span class="about__experience-text">Anos de<br>Experiência</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products -->
+        <section class="products section" id="products">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Nossos Produtos</h2>
+                    <p class="section__subtitle">Delícias artesanais para todas as ocasiões</p>
+                </div>
+                
+                <div class="products__container grid">
+                    <div class="product__card">
+                        <div class="product__img">
+                            <img src="/img/bololaco.png" alt="Bolos Personalizados">
+                            <div class="product__overlay">
+                                <a href="#contact" class="btn btn--small">Encomendar</a>
+                            </div>
+                        </div>
+                        <div class="product__data">
+                            <h3 class="product__title">Bolos Personalizados</h3>
+                            <p class="product__description">
+                                Bolos únicos para aniversários, casamentos e eventos especiais. 
+                                Sabores e decorações personalizadas.
+                            </p>
+                            <div class="product__features">
+                                <span class="feature-tag">Personalizado</span>
+                                <span class="feature-tag">Diversos Sabores</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product__card">
+                        <div class="product__img">
+                            <img src="/img/docinho.png" alt="Bombons e Trufas">
+                            <div class="product__overlay">
+                                <a href="#contact" class="btn btn--small">Encomendar</a>
+                            </div>
+                        </div>
+                        <div class="product__data">
+                            <h3 class="product__title">Bombons & Trufas</h3>
+                            <p class="product__description">
+                                Bombons artesanais e trufas gourmet com recheios especiais. 
+                                Perfeitos para presentear ou se deliciar.
+                            </p>
+                            <div class="product__features">
+                                <span class="feature-tag">Artesanal</span>
+                                <span class="feature-tag">Gourmet</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product__card">
+                        <div class="product__img">
+                            <img src="/img/diver.png" alt="Mini Kits">
+                            <div class="product__overlay">
+                                <a href="#contact" class="btn btn--small">Encomendar</a>
+                            </div>
+                        </div>
+                        <div class="product__data">
+                            <h3 class="product__title">Mini Kits</h3>
+                            <p class="product__description">
+                                Kits especiais com variedade de doces em porções individuais. 
+                                Ideais para eventos e comemorações.
+                            </p>
+                            <div class="product__features">
+                                <span class="feature-tag">Variedade</span>
+                                <span class="feature-tag">Eventos</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product__card">
+                        <div class="product__img">
+                            <img src="/img/torta.png" alt="Mousses Especiais">
+                            <div class="product__overlay">
+                                <a href="#contact" class="btn btn--small">Encomendar</a>
+                            </div>
+                        </div>
+                        <div class="product__data">
+                            <h3 class="product__title">Mousses Especiais</h3>
+                            <p class="product__description">
+                                Mousses cremosos de maracujá, chocolate e outros sabores especiais. 
+                                Sobremesas irresistíveis.
+                            </p>
+                            <div class="product__features">
+                                <span class="feature-tag">Cremoso</span>
+                                <span class="feature-tag">Sabores Únicos</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section class="gallery section" id="gallery">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Galeria de Trabalhos</h2>
+                    <p class="section__subtitle">Confira alguns dos nossos trabalhos especiais</p>
+                </div>
+                
+                <div class="gallery__filters">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="bolos">Bolos</button>
+                    <button class="filter-btn" data-filter="bombons">Bombons</button>
+                    <button class="filter-btn" data-filter="especiais">Especiais</button>
+                </div>
+                
+                <div class="gallery__container grid">
+                    <div class="gallery__item" data-category="bolos">
+                        <img src="/img/fute.png" alt="Bolo de Futebol" loading="lazy">
+                        <div class="gallery__overlay">
+                            <h4>Bolo Tema Futebol</h4>
+                            <p>Bolo personalizado para festa de aniversário</p>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery__item" data-category="bolos">
+                        <img src="/img/preto.png" alt="Bolo com Laços" loading="lazy">
+                        <div class="gallery__overlay">
+                            <h4>Bolo Elegante</h4>
+                            <p>Decoração sofisticada com laços pretos</p>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery__item" data-category="especiais">
+                        <img src="/img/2anos.png" alt="Bolo 2 Anos" loading="lazy">
+                        <div class="gallery__overlay">
+                            <h4>Aniversário 2 Anos</h4>
+                            <p>Bolo temático para comemoração especial</p>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery__item" data-category="bombons">
+                        <img src="/img/trufa.png" alt="Bombons Artesanais" loading="lazy">
+                        <div class="gallery__overlay">
+                            <h4>Bombons Gourmet</h4>
+                            <p>Variedade de sabores artesanais</p>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery__item" data-category="bolos">
+                        <img src="/img/edmar.png" alt="Bolo Personalizado" loading="lazy">
+                        <div class="gallery__overlay">
+                            <h4>Bolo Personalizado</h4>
+                            <p>Criação única para ocasião especial</p>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery__item" data-category="especiais">
+                        <img src="/img/natalina.png" alt="Doces Especiais" loading="lazy">
+                        <div class="gallery__overlay">
+                            <h4>Doces Especiais</h4>
+                            <p>Mini doces para eventos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials section">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">O que nossos clientes dizem</h2>
+                    <p class="section__subtitle">Depoimentos de quem já provou nossos doces</p>
+                </div>
+                
+                <div class="testimonials__container">
+                    <div class="testimonial__card">
+                        <div class="testimonial__stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial__text">
+                            "O bolo de aniversário da minha filha ficou perfeito! A Aurya capturou exatamente 
+                            o que queríamos. Sabor incrível e decoração impecável."
+                        </p>
+                        <div class="testimonial__author">
+                            <div class="testimonial__author-info">
+                                <h4>Maria Silva</h4>
+                                <span>Cliente Satisfeita</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial__card">
+                        <div class="testimonial__stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial__text">
+                            "Os bombons são divinos! Encomendei para um evento corporativo e todos elogiaram. 
+                            Qualidade excepcional e atendimento nota 10."
+                        </p>
+                        <div class="testimonial__author">
+                            <div class="testimonial__author-info">
+                                <h4>João Santos</h4>
+                                <span>Empresário</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial__card">
+                        <div class="testimonial__stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial__text">
+                            "Já encomendei várias vezes e sempre supera as expectativas. Os doces são uma obra 
+                            de arte, tanto visualmente quanto no sabor!"
+                        </p>
+                        <div class="testimonial__author">
+                            <div class="testimonial__author-info">
+                                <h4>Ana Costa</h4>
+                                <span>Cliente Fiel</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Entre em Contato</h2>
+                    <p class="section__subtitle">Faça seu pedido ou tire suas dúvidas conosco</p>
+                </div>
+                
+                <div class="contact__container grid">
+                    <div class="contact__data">
+                        <h3 class="contact__title">Informações de Contato</h3>
+                        <p class="contact__description">
+                            Entre em contato conosco para fazer seu pedido personalizado. 
+                            Lembramos que trabalhamos com antecedência para garantir a qualidade.
+                        </p>
+                        
+                        <div class="contact__info">
+                            <div class="contact__info-item">
+                                <i class="fab fa-whatsapp"></i>
+                                <div>
+                                    <h4>WhatsApp</h4>
+                                    <span>(61) 99455-2429</span>
+                                </div>
+                            </div>
+                            
+                            <div class="contact__info-item">
+                                <i class="fab fa-instagram"></i>
+                                <div>
+                                    <h4>Instagram</h4>
+                                    <span>@cakes_fest_bsb</span>
+                                </div>
+                            </div>
+                            
+                            <div class="contact__info-item">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <h4>Horário de Funcionamento</h4>
+                                    <span>Segunda a Sábado: 10h às 18h</span>
+                                </div>
+                            </div>
+                            
+                            <div class="contact__info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h4>Localização</h4>
+                                    <span>Ceilândia, DF</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__social">
+                            <a href="https://wa.me/5561994552429" class="social-link" target="_blank">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="https://instagram.com/cakes_fest_bsb" class="social-link" target="_blank">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://facebook.com/cakesfestbsb" class="social-link" target="_blank">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact__form">
+                        <form id="contact-form" class="form">
+                            <div class="form__group">
+                                <input type="text" id="name" name="name" class="form__input" placeholder=" " required>
+                                <label for="name" class="form__label">Nome Completo</label>
+                            </div>
+                            
+                            <div class="form__group">
+                                <input type="email" id="email" name="email" class="form__input" placeholder=" " required>
+                                <label for="email" class="form__label">E-mail</label>
+                            </div>
+                            
+                            <div class="form__group">
+                                <input type="tel" id="phone" name="phone" class="form__input" placeholder=" " required>
+                                <label for="phone" class="form__label">Telefone</label>
+                            </div>
+                            
+                            <div class="form__group">
+                                <select id="product" name="product" class="form__input" required>
+                                    <option value="">Selecione o produto</option>
+                                    <option value="bolo-personalizado">Bolo Personalizado</option>
+                                    <option value="bombons-trufas">Bombons e Trufas</option>
+                                    <option value="mini-kits">Mini Kits</option>
+                                    <option value="mousses">Mousses Especiais</option>
+                                    <option value="outros">Outros</option>
+                                </select>
+                                <label for="product" class="form__label">Produto de Interesse</label>
+                            </div>
+                            
+                            <div class="form__group">
+                                <textarea id="message" name="message" class="form__input form__textarea" placeholder=" " required></textarea>
+                                <label for="message" class="form__label">Mensagem</label>
+                            </div>
+                            
+                            <button type="submit" class="btn btn--primary btn--full">
+                                <i class="fas fa-paper-plane"></i>
+                                Enviar Mensagem
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__container grid">
+                <div class="footer__content">
+                    <div class="footer__logo">
+                        <i class="fas fa-birthday-cake"></i>
+                        <span>Cakes Fest BSB</span>
+                    </div>
+                    <p class="footer__description">
+                        Confeitaria artesanal em Ceilândia, criando momentos doces e especiais 
+                        para você e sua família.
+                    </p>
+                    <div class="footer__social">
+                        <a href="https://wa.me/5561994552429" class="social-link" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://instagram.com/cakes_fest_bsb" class="social-link" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://facebook.com/cakesfestbsb" class="social-link" target="_blank">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer__content">
+                    <h3 class="footer__title">Links Rápidos</h3>
+                    <ul class="footer__links">
+                        <li><a href="#home" class="footer__link">Início</a></li>
+                        <li><a href="#about" class="footer__link">Sobre</a></li>
+                        <li><a href="#products" class="footer__link">Produtos</a></li>
+                        <li><a href="#gallery" class="footer__link">Galeria</a></li>
+                        <li><a href="#contact" class="footer__link">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__content">
+                    <h3 class="footer__title">Produtos</h3>
+                    <ul class="footer__links">
+                        <li><a href="#products" class="footer__link">Bolos Personalizados</a></li>
+                        <li><a href="#products" class="footer__link">Bombons & Trufas</a></li>
+                        <li><a href="#products" class="footer__link">Mini Kits</a></li>
+                        <li><a href="#products" class="footer__link">Mousses Especiais</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__content">
+                    <h3 class="footer__title">Contato</h3>
+                    <ul class="footer__info">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Ceilândia, DF</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>(61) 99455-2429</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>Seg-Sáb: 10h às 18h</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer__copy">
+                <p>&copy; 2024 Cakes Fest BSB. Todos os direitos reservados.</p>
+                <p>Desenvolvido com ❤️ para levar doçura ao seu dia</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Up Button -->
+    <a href="#" class="scrollup" id="scroll-up">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
+
